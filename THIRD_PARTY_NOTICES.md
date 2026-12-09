@@ -29,3 +29,7 @@ Build tools (not shipped): Vite (MIT), TypeScript (Apache-2.0).
 ## Phase 1 (desktop reading) data sources
 - Citation summaries: abstracts and citation counts from OpenAlex (CC0), fetched only when you click a citation; cached on your device.
 - arXiv search: in the browser through OpenAlex; in the Mac app through arXiv's public API (export.arxiv.org). Thank you to arXiv for use of its open access interoperability. Only the words you type are sent.
+
+## Phase 2 (study tools)
+- Flashcard scheduling follows the FSRS-5 algorithm (Free Spaced Repetition Scheduler, by Jarrett Ye and the open-spaced-repetition project), written for Proton from the published formulas and default parameters. No FSRS code is included.
+- Confusion heatmap, Feynman ladder, explain-back, claim → evidence map, typed links and question-first notes are rule-based and run entirely on your device; their data stays in this browser / app (and in your backup file).
