@@ -22,3 +22,6 @@ Build tools (not shipped): Vite (MIT), TypeScript (Apache-2.0).
 - arXiv papers: PDF and HTML versions are fetched from `arxiv.org` (no account, no key). Thank you to arXiv for use of its open access interoperability. Each paper keeps its own licence.
 - Paper details (references, cited-by, abstract): OpenAlex API (`api.openalex.org`), data released under CC0. No personal data is sent.
 - Hindi translation: done on the device by the browser's built-in Translator (Chrome) or Apple's Translation framework (Mac app). Only if neither exists, an optional "Open in Google Translate" link is shown; nothing is sent unless you click it.
+- Wikipedia preview: asks the Wikipedia API (`en.wikipedia.org`, `hi.wikipedia.org`) only for the words you select and press "Wiki" on. Text under CC BY-SA.
+- Today on arXiv: the Mac app reads arXiv's public RSS (`rss.arxiv.org`); the website uses OpenAlex. Thank you to arXiv for use of its open access interoperability.
+- Quantum pack glossary and Bloch sphere: written for Proton (original content).
