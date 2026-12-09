@@ -21,3 +21,4 @@ Build tools (not shipped): Vite (MIT), TypeScript (Apache-2.0).
 - Open from a link: downloads the PDF straight from the address you paste (e.g. arxiv.org).
 - arXiv papers: PDF and HTML versions are fetched from `arxiv.org` (no account, no key). Thank you to arXiv for use of its open access interoperability. Each paper keeps its own licence.
 - Paper details (references, cited-by, abstract): OpenAlex API (`api.openalex.org`), data released under CC0. No personal data is sent.
+- Hindi translation: done on the device by the browser's built-in Translator (Chrome) or Apple's Translation framework (Mac app). Only if neither exists, an optional "Open in Google Translate" link is shown; nothing is sent unless you click it.
