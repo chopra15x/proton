@@ -25,3 +25,7 @@ Build tools (not shipped): Vite (MIT), TypeScript (Apache-2.0).
 - Wikipedia preview: asks the Wikipedia API (`en.wikipedia.org`, `hi.wikipedia.org`) only for the words you select and press "Wiki" on. Text under CC BY-SA.
 - Today on arXiv: the Mac app reads arXiv's public RSS (`rss.arxiv.org`); the website uses OpenAlex. Thank you to arXiv for use of its open access interoperability.
 - Quantum pack glossary and Bloch sphere: written for Proton (original content).
+
+## Phase 1 (desktop reading) data sources
+- Citation summaries: abstracts and citation counts from OpenAlex (CC0), fetched only when you click a citation; cached on your device.
+- arXiv search: in the browser through OpenAlex; in the Mac app through arXiv's public API (export.arxiv.org). Thank you to arXiv for use of its open access interoperability. Only the words you type are sent.
