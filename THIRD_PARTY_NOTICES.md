@@ -6,6 +6,16 @@ Proton bundles these open-source libraries:
 |---|---|---|
 | [pdf.js](https://github.com/mozilla/pdf.js) (`pdfjs-dist`) | 4.10.38 | Apache-2.0 |
 | [StPageFlip](https://github.com/Nodlik/StPageFlip) (`page-flip`) | 2.0.7 | MIT |
+| [tesseract.js](https://github.com/naptha/tesseract.js) + tesseract.js-core (`app/public/ocr/`) | 7.0.0 | Apache-2.0 (licence files in that folder) |
+| Tesseract trained data, English + Hindi (`@tesseract.js-data/*` 4.0.0_best_int) | 4.0.0 | Apache-2.0 |
 | pdf.js CMaps and standard fonts (`app/public/pdfjs/`) | — | see `LICENSE`, `LICENSE_FOXIT` and `LICENSE_LIBERATION` in that folder |
 
 Build tools (not shipped): Vite (MIT), TypeScript (Apache-2.0).
+
+## Media
+- `app/public/sounds/turn1-4.mp3`: cut from “Turning pages.wav” by bdunis4 on Freesound, **CC0 (public domain)**.
+- `app/public/sample/proton-guide.pdf`: written for Proton (original content).
+
+## Online services (only when you use the feature)
+- Define a word: Wiktionary REST API (`en.wiktionary.org`), definitions under CC BY-SA.
+- Open from a link: downloads the PDF straight from the address you paste (e.g. arxiv.org).
