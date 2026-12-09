@@ -19,3 +19,5 @@ Build tools (not shipped): Vite (MIT), TypeScript (Apache-2.0).
 ## Online services (only when you use the feature)
 - Define a word: Wiktionary REST API (`en.wiktionary.org`), definitions under CC BY-SA.
 - Open from a link: downloads the PDF straight from the address you paste (e.g. arxiv.org).
+- arXiv papers: PDF and HTML versions are fetched from `arxiv.org` (no account, no key). Thank you to arXiv for use of its open access interoperability. Each paper keeps its own licence.
+- Paper details (references, cited-by, abstract): OpenAlex API (`api.openalex.org`), data released under CC0. No personal data is sent.
